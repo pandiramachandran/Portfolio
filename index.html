@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pandi R | Theatre & Film Artist — Portfolio</title>
+  <meta name="description" content="Pandi R — Theatre and Film Artist specialising in performance, direction and storytelling. M.A. Theatre & Film Studies, Alagappa University. Explore award-winning performances, teaching experience and skills.">
+  <meta name="keywords" content="Pandi R, theatre artist, film artist, performer, Alagappa University, mime, drama, direction">
+  <meta name="author" content="Pandi R">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Pandi R | Theatre & Film Artist">
+  <meta property="og:description" content="Creative and passionate Theatre and Film artist with a strong background in performance, direction and storytelling.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts: Cormorant Garamond for dramatic display type, Manrope for clean body/UI text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__mark">
+      <span class="loader__ring"></span>
+      <span class="loader__initial">PR</span>
+    </div>
+    <p class="loader__label">Raising the curtain…</p>
+  </div>
+
+  <!-- ============ SCROLL PROGRESS BAR ============ -->
+  <div class="progress-bar" id="progressBar" role="progressbar" aria-hidden="true"></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__brand">PANDI<span>R.</span></a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#home" class="nav__link active-link" data-nav>Home</a>
+        <a href="#about" class="nav__link" data-nav>About</a>
+        <a href="#education" class="nav__link" data-nav>Education</a>
+        <a href="#experience" class="nav__link" data-nav>Experience</a>
+        <a href="#skills" class="nav__link" data-nav>Skills</a>
+        <a href="#performances" class="nav__link" data-nav>Performances</a>
+        <a href="#awards" class="nav__link" data-nav>Awards</a>
+        <a href="#contact" class="nav__link" data-nav>Contact</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__spotlight" id="spotlight" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+      <div class="hero__curtain hero__curtain--left" aria-hidden="true"></div>
+      <div class="hero__curtain hero__curtain--right" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">Theatre &amp; Film Artist</p>
+        <h1 class="hero__name reveal">
+          Pandi <span class="hero__name-accent">R</span>
+        </h1>
+        <p class="hero__typed-wrap reveal">
+          <span id="typedText" class="hero__typed"></span><span class="hero__cursor">|</span>
+        </p>
+        <p class="hero__intro reveal">
+          Creative and passionate Theatre &amp; Film artist with a strong foundation in
+          performance, direction and storytelling — dedicated to using artistic expression
+          to create impactful experiences on stage and screen.
+        </p>
+
+        <div class="hero__cta reveal">
+          <a href="#performances" class="btn btn--primary">View Performances</a>
+          <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+        </div>
+
+        <div class="hero__stats reveal">
+          <div class="stat">
+            <span class="stat__num" data-count="5">0</span>
+            <span class="stat__label">First Prize Wins</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="4">0</span>
+            <span class="stat__label">Years of Study</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="6">0</span>
+            <span class="stat__label">Productions &amp; Events</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="2">0</span>
+            <span class="stat__label">Languages</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal">Act I</p>
+        <h2 class="section__title reveal">About Me</h2>
+
+        <div class="about__grid">
+          <div class="about__portrait reveal">
+            <div class="about__frame">
+              <div class="about__photo-placeholder" role="img" aria-label="Portrait of Pandi R">
+                <span>PR</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__copy reveal">
+            <p>
+              I am a Theatre and Film artist based in Pudukkottai, Tamil Nadu, holding a
+              Master's degree in Theatre and Film Studies from Alagappa University, Karaikudi.
+              My practice moves fluidly between performance, direction and storytelling — from
+              mime and folk music to comedy skits and full-length dramatic productions.
+            </p>
+            <p>
+              What draws me to this craft is its power to translate lived experience into
+              something an audience can feel. Whether performing on a competitive stage,
+              directing a scene, or teaching the next generation of theatre students, I aim to
+              use artistic expression to create work that is impactful and meaningful.
+            </p>
+            <p>
+              Alongside my creative practice, I bring a foundation in business administration —
+              a background that shapes how I plan, manage and lead productions from concept to
+              curtain call.
+            </p>
+
+            <div class="about__facts">
+              <div class="fact">
+                <span class="fact__label">Based in</span>
+                <span class="fact__value">Pudukkottai, Tamil Nadu</span>
+              </div>
+              <div class="fact">
+                <span class="fact__label">Focus</span>
+                <span class="fact__value">Performance &amp; Direction</span>
+              </div>
+              <div class="fact">
+                <span class="fact__label">Education</span>
+                <span class="fact__value">M.A. Theatre &amp; Film Studies</span>
+              </div>
+              <div class="fact">
+                <span class="fact__label">Languages</span>
+                <span class="fact__value">Tamil &amp; English</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section section--alt" id="education">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal">Act II</p>
+        <h2 class="section__title reveal">Education</h2>
+        <p class="section__lede reveal">The academic foundation behind the craft.</p>
+
+        <div class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2022 — 2024</span>
+              <h3 class="timeline__title">M.A., Theatre and Film Studies</h3>
+              <p class="timeline__place">Alagappa University, Karaikudi</p>
+              <p class="timeline__desc">
+                Postgraduate study focused on performance theory, direction and the practical
+                craft of theatre and film — the foundation of my current creative work and
+                teaching practice.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2017 — 2020</span>
+              <h3 class="timeline__title">B.B.A., Bachelor of Business Administration</h3>
+              <p class="timeline__place">Government Arts and Science College, Perunavalur, Aranthanghi — 614616</p>
+              <p class="timeline__desc">
+                Undergraduate degree in business administration, building management,
+                planning and leadership skills that now support production and event management.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal">Act III</p>
+        <h2 class="section__title reveal">Experience</h2>
+        <p class="section__lede reveal">Time spent guiding others through the craft.</p>
+
+        <div class="exp-card reveal">
+          <div class="exp-card__mark" aria-hidden="true"></div>
+          <div class="exp-card__body">
+            <div class="exp-card__head">
+              <h3>Teaching Experience</h3>
+              <span class="exp-card__date">January 2025 — July 2025</span>
+            </div>
+            <p class="exp-card__place">Department of Theatre and Film Studies, Alagappa University, Karaikudi</p>
+            <p class="exp-card__desc">
+              Supported instruction within the Department of Theatre and Film Studies,
+              sharing practical performance knowledge and mentoring students in acting,
+              direction and stagecraft grounded in real production experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal">Act IV</p>
+        <h2 class="section__title reveal">Skills</h2>
+        <p class="section__lede reveal">The craft, on stage and behind the scenes.</p>
+
+        <div class="skills__grid">
+
+          <div class="skills__col reveal">
+            <h3 class="skills__heading">Performance &amp; Craft Skills</h3>
+            <div class="skill-bar">
+              <div class="skill-bar__top"><span>Theatre Performance</span><span>95%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__top"><span>Mime &amp; Physical Theatre</span><span>92%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__top"><span>Direction &amp; Storytelling</span><span>88%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__top"><span>Comedy &amp; Skit Writing</span><span>85%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__top"><span>Music &amp; Folk Orchestra</span><span>80%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="80"></div></div>
+            </div>
+          </div>
+
+          <div class="skills__col reveal">
+            <h3 class="skills__heading">Professional &amp; Soft Skills</h3>
+            <div class="skill-bar">
+              <div class="skill-bar__top"><span>Leadership</span><span>90%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__top"><span>Management Skills</span><span>88%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__top"><span>Creativity</span><span>95%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__top"><span>Critical Thinking</span><span>85%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__top"><span>Negotiation</span><span>80%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="80"></div></div>
+            </div>
+          </div>
+
+          <div class="skills__col reveal">
+            <h3 class="skills__heading">Tools &amp; Categories</h3>
+            <ul class="tag-list">
+              <li class="tag">Microsoft Office</li>
+              <li class="tag">Production Planning</li>
+              <li class="tag">Stage Direction</li>
+              <li class="tag">Character Development</li>
+              <li class="tag">Team Leadership</li>
+              <li class="tag">Event Coordination</li>
+              <li class="tag">Public Speaking</li>
+              <li class="tag">Improvisation</li>
+            </ul>
+
+            <h3 class="skills__heading skills__heading--spaced">Skill Categories</h3>
+            <div class="category-pills">
+              <span class="pill pill--stage">Stage Craft</span>
+              <span class="pill pill--lead">Leadership</span>
+              <span class="pill pill--admin">Management</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED PERFORMANCES ("Projects") ============ -->
+    <section class="section" id="performances">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal">Act V</p>
+        <h2 class="section__title reveal">Featured Performances &amp; Productions</h2>
+        <p class="section__lede reveal">
+          Award-winning and notable work across mime, music, comedy and drama.
+        </p>
+
+        <div class="cards-grid">
+
+          <article class="proj-card reveal">
+            <div class="proj-card__media proj-card__media--1" aria-hidden="true">
+              <span class="proj-card__icon">MI</span>
+            </div>
+            <div class="proj-card__body">
+              <h3>Mime Performance — PENTARISM 2023</h3>
+              <p class="proj-card__desc">
+                Winning mime performance at the PENTARISM 2023 Seminar and Inter-Collegiate
+                Competition, delivered at Nachiappa Swamigal Arts and Science College, Koviloor.
+              </p>
+              <div class="proj-card__tags">
+                <span>Mime</span><span>Physical Theatre</span><span>Competition</span>
+              </div>
+              <div class="proj-card__actions">
+                <span class="proj-card__badge">First Prize</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card reveal">
+            <div class="proj-card__media proj-card__media--2" aria-hidden="true">
+              <span class="proj-card__icon">FO</span>
+            </div>
+            <div class="proj-card__body">
+              <h3>Folk Orchestra — Alagappa Talent Exhibit</h3>
+              <p class="proj-card__desc">
+                First-prize music performance in the Folk Orchestra category at the Alagappa
+                University Talent Exhibit Show 2023, organised by the Cultural Club.
+              </p>
+              <div class="proj-card__tags">
+                <span>Music</span><span>Folk Orchestra</span><span>Ensemble</span>
+              </div>
+              <div class="proj-card__actions">
+                <span class="proj-card__badge">First Prize</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card reveal">
+            <div class="proj-card__media proj-card__media--3" aria-hidden="true">
+              <span class="proj-card__icon">CS</span>
+            </div>
+            <div class="proj-card__body">
+              <h3>Comedy Skit — National Nutrition Month</h3>
+              <p class="proj-card__desc">
+                First-prize comedy skit performed for the Department of Women's Studies,
+                Alagappa University, as part of National Nutrition Month celebrations.
+              </p>
+              <div class="proj-card__tags">
+                <span>Comedy</span><span>Skit Writing</span><span>Ensemble</span>
+              </div>
+              <div class="proj-card__actions">
+                <span class="proj-card__badge">First Prize</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card reveal">
+            <div class="proj-card__media proj-card__media--4" aria-hidden="true">
+              <span class="proj-card__icon">PL</span>
+            </div>
+            <div class="proj-card__body">
+              <h3>"Sonna Theriyadhu" — Sivagangai Book Fair</h3>
+              <p class="proj-card__desc">
+                Featured play performance at the Sivagangai Second Book Fair 2023, conducted
+                by the Sivagangai District Administration, Government of Tamil Nadu.
+              </p>
+              <div class="proj-card__tags">
+                <span>Drama</span><span>Public Performance</span>
+              </div>
+              <div class="proj-card__actions">
+                <span class="proj-card__badge">Featured</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card reveal">
+            <div class="proj-card__media proj-card__media--5" aria-hidden="true">
+              <span class="proj-card__icon">DR</span>
+            </div>
+            <div class="proj-card__body">
+              <h3>"Nuvvai" Drama — DRONA 2024</h3>
+              <p class="proj-card__desc">
+                Best Performance recognition for the drama "Nuvvai" at DRONA 2024, organised
+                by the Department of Disaster Management, Alagappa University.
+              </p>
+              <div class="proj-card__tags">
+                <span>Drama</span><span>Lead Performance</span>
+              </div>
+              <div class="proj-card__actions">
+                <span class="proj-card__badge">Best Performance</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card reveal">
+            <div class="proj-card__media proj-card__media--6" aria-hidden="true">
+              <span class="proj-card__icon">SK</span>
+            </div>
+            <div class="proj-card__body">
+              <h3>Independence Day Skit — Cultural Club</h3>
+              <p class="proj-card__desc">
+                Performed a skit on "Mahakavi Bharathiyar and the National Freedom Movement"
+                for India's 77th Independence Day, organised by the Cultural Club, Alagappa University.
+              </p>
+              <div class="proj-card__tags">
+                <span>Drama</span><span>Historical Theatre</span>
+              </div>
+              <div class="proj-card__actions">
+                <span class="proj-card__badge">Featured</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section section--alt" id="certifications">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal">Act VI</p>
+        <h2 class="section__title reveal">Certifications &amp; Workshops</h2>
+
+        <div class="cards-grid cards-grid--certs">
+          <article class="cert-card reveal">
+            <div class="cert-card__icon">INT</div>
+            <h3>International Theatre Workshop — "Performative Space"</h3>
+            <p>Jointly organised by CESCI, NIGAZH Theatre Centre and GUB Company Art Centre for
+              experiencing socio-cultural interaction, Madurai.</p>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-card__icon">SEM</div>
+            <h3>PENTARISM 2023 — Seminar &amp; Inter-Collegiate Competition</h3>
+            <p>Participated at Nachiappa Swamigal Arts and Science College, Koviloor.</p>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-card__icon">UGC</div>
+            <h3>Swachhata Pakhwada 2023</h3>
+            <p>UGC initiative activities, Alagappa University, Karaikudi — 1st to 15th September 2023.</p>
+          </article>
+
+          <article class="cert-card cert-card--placeholder reveal">
+            <div class="cert-card__icon">+</div>
+            <h3>More Certifications Coming Soon</h3>
+            <p>Additional formal certifications will be listed here as they are completed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AWARDS ============ -->
+    <section class="section" id="awards">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal">Act VII</p>
+        <h2 class="section__title reveal">Awards &amp; Achievements</h2>
+
+        <div class="awards__list">
+          <div class="award reveal">
+            <span class="award__icon">01</span>
+            <div>
+              <h3>First Prize — Mime</h3>
+              <p>PENTARISM 2023, Seminar &amp; Inter-Collegiate Competition, Nachiappa Swamigal Arts and Science College, Koviloor.</p>
+            </div>
+          </div>
+          <div class="award reveal">
+            <span class="award__icon">02</span>
+            <div>
+              <h3>First Prize — Folk Orchestra (Music)</h3>
+              <p>Alagappa University Talent Exhibit Show 2023, organised by the Cultural Club — 2nd to 4th March 2023.</p>
+            </div>
+          </div>
+          <div class="award reveal">
+            <span class="award__icon">03</span>
+            <div>
+              <h3>First Prize — Comedy Skit</h3>
+              <p>Department of Women's Studies, Alagappa University — National Nutrition Month celebration, 28th–29th September 2022.</p>
+            </div>
+          </div>
+          <div class="award reveal">
+            <span class="award__icon">04</span>
+            <div>
+              <h3>"Sonna Theriyadhu" — Featured Play</h3>
+              <p>Sivagangai Second Book Fair 2023, conducted by the Sivagangai District Administration, Government of Tamil Nadu.</p>
+            </div>
+          </div>
+          <div class="award reveal">
+            <span class="award__icon">05</span>
+            <div>
+              <h3>Best Performance — "Nuvvai" Drama</h3>
+              <p>DRONA 2024, organised by the Department of Disaster Management, Alagappa University, Karaikudi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LANGUAGES ============ -->
+    <section class="section section--alt" id="languages">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal">Act VIII</p>
+        <h2 class="section__title reveal">Languages</h2>
+
+        <div class="lang__grid">
+          <div class="lang-card reveal">
+            <h3>Tamil</h3>
+            <div class="skill-bar__track"><div class="skill-bar__fill" data-width="100"></div></div>
+            <span class="lang-card__level">Native</span>
+          </div>
+          <div class="lang-card reveal">
+            <h3>English</h3>
+            <div class="skill-bar__track"><div class="skill-bar__fill" data-width="80"></div></div>
+            <span class="lang-card__level">Professional</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal">Final Act</p>
+        <h2 class="section__title reveal">Let's Create Something Together</h2>
+        <p class="section__lede reveal">
+          Open to performance, direction and teaching opportunities in theatre and film.
+        </p>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <a class="contact__item" href="tel:+916384873969">
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div><span class="contact__label">Phone</span><span class="contact__value">+91 63 84 87 39 69</span></div>
+            </a>
+            <a class="contact__item" href="mailto:Pandipandi7070@gmail.com">
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M2.5 5.5h19v13h-19z"/><path d="M3 6l9 7 9-7"/></svg>
+              </span>
+              <div><span class="contact__label">Email</span><span class="contact__value">Pandipandi7070@gmail.com</span></div>
+            </a>
+            <a class="contact__item" href="#" data-placeholder>
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="9" width="4" height="12" rx="0.5"/><circle cx="4.5" cy="4.5" r="1.8"/><path d="M10.5 21v-8.5M10.5 12.5a3.5 3.5 0 0 1 7 0V21M17.5 12.5V21"/></svg>
+              </span>
+              <div><span class="contact__label">LinkedIn</span><span class="contact__value">Add profile link</span></div>
+            </a>
+            <a class="contact__item" href="#" data-placeholder>
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l2.92-2.92a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.54-.54L3.54 13.4a5 5 0 0 0 7.07 7.07l1.49-1.49"/></svg>
+              </span>
+              <div><span class="contact__label">GitHub / Portfolio Link</span><span class="contact__value">Add link</span></div>
+            </a>
+            <div class="contact__item contact__item--static">
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div><span class="contact__label">Location</span><span class="contact__value">Ln Puram 4th Std, Aranthanghi (TK), Pudukkottai (DT) — 614616</span></div>
+            </div>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#home" class="footer__brand">PANDI<span>R.</span></a>
+      <p class="footer__tag">Theatre &amp; Film Artist — Performance · Direction · Storytelling</p>
+      <div class="footer__links">
+        <a href="tel:+916384873969">+91 63 84 87 39 69</a>
+        <span aria-hidden="true">•</span>
+        <a href="mailto:Pandipandi7070@gmail.com">Pandipandi7070@gmail.com</a>
+      </div>
+      <p class="footer__copy">© <span id="year"></span> Pandi R. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
